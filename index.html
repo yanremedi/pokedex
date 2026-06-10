@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="pokedex">
+            <!-- Parte superior (tela vermelha) -->
+            <div class="pokedex-header">
+                <div class="pokedex-top-circle"></div>
+                <div class="pokedex-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light blue"></div>
+                </div>
+            </div>
+
+            <!-- Tela principal -->
+            <div class="pokedex-screen">
+                <!-- Campo de pesquisa -->
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="pokemonInput" 
+                        class="search-input" 
+                        placeholder="Digite o nome ou número"
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn" class="search-btn">Buscar</button>
+                </div>
+
+                <!-- Imagem e informações do Pokémon -->
+                <div class="pokemon-display">
+                    <div class="pokemon-image-container">
+                        <img id="pokemonImage" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/pokemon/1.png" alt="Pokémon">
+                    </div>
+
+                    <div class="pokemon-info">
+                        <div class="pokemon-id">
+                            <span id="pokemonNumber">#001</span>
+                        </div>
+                        <div class="pokemon-name">
+                            <h1 id="pokemonName">Bulbasaur</h1>
+                        </div>
+                        <div class="pokemon-types">
+                            <span id="pokemonType1" class="type-badge">Planta</span>
+                            <span id="pokemonType2" class="type-badge"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mensagem de erro -->
+                <div id="errorMessage" class="error-message"></div>
+
+                <!-- Botões de navegação -->
+                <div class="navigation-buttons">
+                    <button id="prevBtn" class="nav-btn">← Anterior</button>
+                    <button id="nextBtn" class="nav-btn">Próximo →</button>
+                </div>
+            </div>
+
+            <!-- Parte inferior (características gerais) -->
+            <div class="pokedex-bottom">
+                <div class="bottom-detail"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
